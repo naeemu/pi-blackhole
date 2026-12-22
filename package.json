@@ -66,6 +66,7 @@
     "oxlint": "1.98.0",
     "simple-git-hooks": "^2.14.0",
     "typebox": "1.4.10",
+    "vite": "8.0.16",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
@@ -83,7 +84,7 @@
       "oxfmt --no-error-on-unmatched-pattern"
     ]
   },
-  "packageManager": "pnpm@12.10.0",
+  "packageManager": "pnpm@11.27.1",
   "pi": {
     "extensions": [
       "./dist/index.js"

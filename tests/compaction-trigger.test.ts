@@ -12,7 +12,6 @@ import * as diagLogModule from "../src/pi-base/diag-log.js";
 import { join } from "node:path";
 import type { CompactionResult } from "@earendil-works/pi-coding-agent";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-
 import {
   recordMidRunFailure,
   recordStaleCtxSkip,

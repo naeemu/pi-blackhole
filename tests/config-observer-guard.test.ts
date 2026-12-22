@@ -6,6 +6,10 @@
  * drained across batches. That combination is loss-free after the F1 drain, so
  * the loader WARNS (via onWarn, falling back to the file diagnostics log) instead of
  * silently clamping the user's threshold.
+ *
+ * Local patch (#508): the fallback must NEVER be console.warn — raw stdout writes
+ * stall the TUI editor window (invariant 2). diagLog is a no-op under vitest, so it
+ * is mocked here to assert the routing.
  */
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
